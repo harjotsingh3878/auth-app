@@ -1,0 +1,23 @@
+# Auth App Root
+
+This is the root directory for the full-stack authentication application.
+
+## Quick Start
+
+### Server Setup
+```bash
+cd server
+npm install
+cp .env.example .env
+# Edit .env with your values
+npm run dev
+```
+
+### Client Setup
+```bash
+cd client
+npm install
+npm start
+```
+
+See the main [README.md](./README.md) for detailed documentation.
